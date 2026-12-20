@@ -1,6 +1,6 @@
 <!-- CP_STATS_START -->
 ## Problem Solving Progress
 
-**Total problems solved: 6**
+**Total problems solved: 8**
 
 <!-- CP_STATS_END -->
